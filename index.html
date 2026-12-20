@@ -1,428 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My_Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/skins/colour-1.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="css/skins/colour-1.css" class="alternate-style" title="color-1" disabled>
-    <link rel="stylesheet" href="css/skins/colour-2.css" class="alternate-style" title="color-2" disabled>
-    <link rel="stylesheet" href="css/skins/colour-3.css" class="alternate-style" title="color-3" disabled>
-    <link rel="stylesheet" href="css/skins/colour-4.css" class="alternate-style" title="color-4" disabled>
-    <link rel="stylesheet" href="css/skins/colour-5.css" class="alternate-style" title="color-5" disabled>
-    <link rel="stylesheet" href="css/style-switcher.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="Portfolio of Thaha Nabeel K A — Software Developer building Python, full-stack and business applications.">
+  <title>Thaha Nabeel K A — Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+  <script defer src="./js/script.js"></script>
 </head>
 <body>
-    <div class="main-container">
-
-
-        <div class="aside">
-            <div class="logo">
-                <a href="#"><span>N</span>abeel</a>
-            </div>
-            <div class="nav-toggler">
-                <span></span>
-            </div>
-            <ul class="nav">
-                <li><a href="#home" class="active"><i class="fa fa-home"></i>Home</a></li>
-                <li><a href="#about"><i class="fa fa-user"></i>About</a></li>
-                <li><a href="#services"><i class="fa fa-list"></i>Services</a></li>
-                <li><a href="#portfolio"><i class="fa fa-briefcase"></i>Portfolio</a></li>
-                <li><a href="#contact"><i class="fa fa-comments"></i>contact</a></li>
-            </ul>
-        </div>
-        <div class="main-contant">
-            <section class="home active section " id="home">
-                <div class="container">
-                    <div class="row">
-                        <div class="home-info padd-15">
-                            <h3 class="hello">Hello, my name is <span class="name">Thaha Nabeel K A</span></h3>
-                            <h3 class="my-profession">I' m a <span class="typing">web designer</span></h3>
-                            <p>I'm a web designer with over 8 years of experience in creating user-friendly websites and graphics. I specialize in web design, UI/UX, and delivering creative, responsive designs that meet business needs.</p>
-                            <a href="#" class="btn">Download CV</a>
-                        </div>
-                        <div class="home-img padd-15">
-                            <img src="images/img8.png" alt="">
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="about section " id="about">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>About Me</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="about-content padd-15">
-                            <div class="row">
-                                <div class="about-text padd-15">
-                                    <h3>I'm Thaha Nabeel and <span>Web Developer</span></h3>
-                                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae, tempore reiciendis. Facilis ex, excepturi laudantium possimus debitis numquam optio labore ipsa repellat, nisi quam ullam corporis libero cumque maxime pariatur, odit ad velit. Officia, recusandae dolores reprehenderit, dolore repellat a delectus, fugit sequi alias ullam illum illo? Deleniti nisi architecto veniam consequatur, expedita alias officiis?</p>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="personal-info padd-15">
-                                    <div class="row">
-                                        <div class="info-item padd-15">
-                                        <p>Birthday : <span>01 june 2005</span></p>
-                                    </div>
-                                    <div class="info-item padd-15">
-                                        <p>Age : <span>20</span></p>
-                                    </div>
-                                    <div class="info-item padd-15">
-                                        <p>Website : <span>www.domain.com</span></p>
-                                    </div>
-                                    <div class="info-item padd-15">
-                                        <p>Email : <span>kathahanabeel@gmail.com</span></p>
-                                    </div>
-                                    <div class="info-item padd-15">
-                                        <p>Degree : <span>Bsc.CS</span></p>
-                                    </div>
-                                    <div class="info-item padd-15">
-                                        <p>Phone : <span>+91 8438754400</span></p>
-                                    </div>
-                                    <div class="info-item padd-15">
-                                        <p>City : <span>Vellore</span></p>
-                                    </div>
-                                    <div class="info-item padd-15">
-                                        <p>Freelance : <span>Available</span></p>
-                                    </div>
-                                    </div>
-                                    <div class="row">
-                                        <div class="buttons padd-15">
-                                            <a href="#contact" data-section-index="1" class="btn hire-me">Hire Me</a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="skills padd-15">
-                                    <div class="row">
-                                        <div class="skill-item padd-15">
-                                            <h5>HTML</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 96%;"></div>
-                                                <div class="skill-percent">96%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>CSS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 80%;"></div>
-                                                <div class="skill-percent">80%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>JS</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 87%;"></div>
-                                                <div class="skill-percent">87%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>PHP</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 76%;"></div>
-                                                <div class="skill-percent">76%</div>
-                                            </div>
-                                        </div>
-                                        <div class="skill-item padd-15">
-                                            <h5>Bootstrap</h5>
-                                            <div class="progress">
-                                                <div class="progress-in" style="width: 70%;"></div>
-                                                <div class="skill-percent">70%</div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="education padd-15">
-                                    <h3 class="title">Education</h3>
-                                    <div class="row">
-                                        <div class="timeline-box padd-15">
-                                            <div class="timeline shadow-dark">
-                                                <!-- timeline item -->
-                                                 <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2024-2026
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachlor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur quidem vero molestias! Doloribus perspiciatis similique blanditiis repellat, possimus facilis nulla aspernatur?</p>
-                                                 </div>
-                                                <!-- timeline item -->
-                                                 <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2024-2026
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachlor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur quidem vero molestias! Doloribus perspiciatis similique blanditiis repellat, possimus facilis nulla aspernatur?</p>
-                                                 </div>
-                                                <!-- timeline item -->
-                                                 <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2024-2026
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachlor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur quidem vero molestias! Doloribus perspiciatis similique blanditiis repellat, possimus facilis nulla aspernatur?</p>
-                                                 </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="experience padd-15">
-                                    <h3 class="title">Experience</h3>
-                                    <div class="row">
-                                        <div class="timeline-box padd-15">
-                                            <div class="timeline shadow-dark">
-                                                <!-- timeline item -->
-                                                 <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2024-2026
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachlor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur quidem vero molestias! Doloribus perspiciatis similique blanditiis repellat, possimus facilis nulla aspernatur?</p>
-                                                 </div>
-                                                <!-- timeline item -->
-                                                 <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2024-2026
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachlor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur quidem vero molestias! Doloribus perspiciatis similique blanditiis repellat, possimus facilis nulla aspernatur?</p>
-                                                 </div>
-                                                <!-- timeline item -->
-                                                 <div class="timeline-item">
-                                                    <div class="circle-dot"></div>
-                                                    <h3 class="timeline-date">
-                                                        <i class="fa fa-calendar"></i> 2024-2026
-                                                    </h3>
-                                                    <h4 class="timeline-title">Bachlor in Computer Science</h4>
-                                                    <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur quidem vero molestias! Doloribus perspiciatis similique blanditiis repellat, possimus facilis nulla aspernatur?</p>
-                                                 </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="service section " id="services">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Services</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-mobile-alt"></i>
-                                </div>
-                                <h4>Web Design</h4>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia fuga quaerat repellat.</p>
-                            </div>
-                        </div>
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-laptop-code"></i>
-                                </div>
-                                <h4>Web Design</h4>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia fuga quaerat repellat.</p>
-                            </div>
-                        </div>
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-palette"></i>
-                                </div>
-                                <h4>Web Design</h4>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia fuga quaerat repellat.</p>
-                            </div>
-                        </div>
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-code"></i>
-                                </div>
-                                <h4>Web Design</h4>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia fuga quaerat repellat.</p>
-                            </div>
-                        </div>
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-search"></i>
-                                </div>
-                                <h4>Web Design</h4>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia fuga quaerat repellat.</p>
-                            </div>
-                        </div>
-                        <div class="service-item padd-15">
-                            <div class="service-item-inner">
-                                <div class="icon">
-                                    <i class="fa fa-bullhorn"></i>
-                                </div>
-                                <h4>Web Design</h4>
-                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia fuga quaerat repellat.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <scetion class="portfolio section " id="portfolio">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Portfolio</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="portfolio-heading">
-                            <h2>My Last Projects :</h2>
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/img3.PNG" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/img4.PNG" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/img5.PNG" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/img6.PNG" alt="">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="portfolio-item padd-15">
-                            <div class="portfolio-item-inner shadow-dark">
-                                <div class="portfolio-img">
-                                    <img src="images/img7.PNG" alt="">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </scetion>
-            <section class="contact section" id="contact">
-                <div class="container">
-                    <div class="row">
-                        <div class="section-title padd-15">
-                            <h2>Contact Me</h2>
-                        </div>
-                    </div>
-                    <h3 class="contact-title padd-15">Have You Any Question ?</h3>
-                    <h4 class="contact-sub-title padd-15">I'M AT YOUR SERVICES</h4>
-                    <div class="row">
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-phone"></i></div>
-                            <h4>Call Us On</h4>
-                            <p>+91 8438754400</p>
-                        </div>
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-map-marker-alt"></i></div>
-                            <h4>Office</h4>
-                            <p>pernambut</p>
-                        </div>
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-envelope"></i></div>
-                            <h4>Email</h4>
-                            <p>kathahanabeel@gmail.com</p>
-                        </div>
-                        <div class="contact-info-item padd-15">
-                            <div class="icon"><i class="fa fa-globe-europe"></i></div>
-                            <h4>Website</h4>
-                            <p>www.domin.com</p>
-                        </div>
-                    </div>
-                    <h3 class="contact-title padd-15">SEND ME AN EMAIL</h3>
-                    <h4 class="contact-sub-title padd-15">I'M VERY RESPONSIVE TO MESSAGES</h4>
-                    <div class="row">
-                        <div class="contact-form padd-15">
-                            <div class="row">
-                                <div class="form-item col-6 padd-15">
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" placeholder="Name">
-                                    </div>
-                                </div>
-                                <div class="form-item col-6 padd-15">
-                                    <div class="form-group">
-                                        <input type="email" class="form-control" placeholder="Email">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <div class="form-group">
-                                        <input type="text" class="form-control" placeholder="Subject">
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <div class="form-group">
-                                        <textarea name="" class="form-control" id="" placeholder="Message"></textarea>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="row">
-                                <div class="form-item col-12 padd-15">
-                                    <button type="submit" class="btn">Send Message</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-        </div>
-    </div>
-    
-<div class="style-switcher">
-    <div class="style-switcher-toggler s-icon">
-        <i class="fas fa-cog fa-spin"></i>
-    </div>
-    <div class="day-night s-icon">
-        <i class="fas "></i>
-    </div>
-    <h4>Theme Colors</h4>
-    <div class="colors">
-        <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-        <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-        <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-        <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-        <span class="color-5" onclick="setActiveStyle('color-5')"></span>
-    </div>
-</div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js" integrity="sha512-+2pW8xXU/rNr7VS+H62aqapfRpqFwnSQh9ap6THjsm41AxgA0MhFRtfrABS+Lx2KHJn82UOrnBKhjZOXpom2LQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="js/script.js"></script>
-    <script src="js/style-switcher.js"></script>
-</body>
-</html>
+  <div class="noise"></div><div class="cursor-glow" aria-hidden="true"></div><div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <header class="topbar"><a class="brand" href="#home"><span class="brand-mark">T<span>.</span></span><span>THAHA NABEEL K A<small>SOFTWARE DEVELOPER</small></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><i></i><i></i></button>
+    <nav class="nav"><a href="#about">About</a><a href="#stack">Stack</a><a href="#work">Projects</a><a href="#experience">Journey</a><a href="#contact" class="nav-cta">Let's talk <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-grid"></div><div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SOFTWARE DEVELOPER OPPORTUNITIES</div>
+        <p class="hero-kicker">HELLO, WORLD. I'M</p>
+        <h1>Thaha Nabeel<br><span class="outlined">K A</span><span class="hero-period">.</span></h1>
+        <p class="hero-lead">I build <span class="gradient-text">useful software</span> — from business-critical desktop systems to modern full-stack applications.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="button button-ghost" href="mailto:kathahanabeel@gmail.com">Get in touch <span>↗</span></a></div>
+        <div class="hero-meta"><span>BASED IN <b>AMBUR, INDIA</b></span><span>FOCUS <b>PYTHON · FULL-STACK</b></span></div>
+      </div>
+      <div class="hero-visual" id="heroVisual" aria-label="Interactive animated 3D developer visualization"><canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas><div class="scene-grid" aria-hidden="true"></div><div class="holo-orbit orbit-a" aria-hidden="true"></div><div class="holo-orbit orbit-b" aria-hidden="true"></div><div class="holo-orbit orbit-c" aria-hidden="true"></div><div class="holo-core" aria-hidden="true"><div class="core-halo"></div><div class="core-ring ring-x"></div><div class="core-ring ring-y"></div><div class="core-ring ring-z"></div><div class="core-sphere"><span> T<span>.</span></span></div></div><div class="core-card hero-glass-panel"><div class="core-top"><span>DEVELOPER PROFILE</span><span>2026 / 12</span></div><div class="identity-stack"><strong>TN</strong><span>SOFTWARE<br>ENGINEERING</span></div><div class="core-bottom"><span>BUILD · SOLVE · ITERATE</span><span class="core-cross">✳</span></div></div><div class="float-tag tag-python"><span>01</span> PYTHON</div><div class="float-tag tag-api"><span>02</span> API DESIGN</div><div class="float-tag tag-sql"><span>03</span> DATABASES</div><div class="visual-caption">INTERACTIVE SYSTEMS · 3D MOTION</div></div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+    <section class="intro-strip"><div><strong>09</strong><span>PRODUCTS IN MY REGISTER</span></div><div><strong>03</strong><span>ACTIVE BUILDS</span></div><div><strong>01</strong><span>DEVELOPED APPLICATION</span></div><div><strong>8.0</strong><span>B.SC. CGPA</span></div></section>
+    <section class="section section-wrap" id="about"><div class="section-label"><span>01 / ABOUT</span><span>THE PERSON BEHIND THE CODE</span></div><div class="about-layout"><h2>Curious by nature.<br><em>Engineer by practice.</em></h2><div class="about-copy"><p class="large-copy">I'm a Computer Science graduate who enjoys turning real operational problems into practical software.</p><p>My work spans Python-based desktop applications, REST APIs, relational databases and modern frontend development. Through hands-on development at Shahi Computers, I've worked on business-focused tools and learned to think beyond code — considering workflows, reliability, usability and delivery.</p><p>I'm currently deepening my engineering practice through larger products involving workforce management, wholesale operations and immersive 3D experiences.</p><div class="text-link-row"><a href="https://github.com/thaha-2005" target="_blank" rel="noreferrer">GITHUB PROFILE ↗</a><a href="https://linkedin.com/in/k-a-thaha-nabeel" target="_blank" rel="noreferrer">LINKEDIN ↗</a></div></div></div></section>
+    <section class="section section-wrap" id="stack"><div class="section-label"><span>02 / TOOLKIT</span><span>TECHNICAL CAPABILITIES</span></div><div class="stack-heading"><h2>The tools I use<br><em>to make things work.</em></h2><p>A practical stack built around backend engineering, database-driven applications and user-facing software.</p></div><div class="skill-grid">
+      <article class="skill-card"><div class="skill-icon">⌘</div><h3>LANGUAGES</h3><p>Python · Java · JavaScript<br>TypeScript · SQL</p><div class="skill-line"><span style="width:88%"></span></div></article>
+      <article class="skill-card"><div class="skill-icon">⌁</div><h3>BACKEND</h3><p>FastAPI · REST APIs<br>SQLAlchemy · ReportLab</p><div class="skill-line"><span style="width:82%"></span></div></article>
+      <article class="skill-card"><div class="skill-icon">▧</div><h3>FRONTEND & DESKTOP</h3><p>React · HTML5 · CSS3<br>Tailwind CSS · PySide6 · Tkinter</p><div class="skill-line"><span style="width:78%"></span></div></article>
+      <article class="skill-card"><div class="skill-icon">◫</div><h3>DATABASES</h3><p>PostgreSQL · MySQL<br>SQLite</p><div class="skill-line"><span style="width:80%"></span></div></article>
+      <article class="skill-card"><div class="skill-icon">⌬</div><h3>TOOLS & DELIVERY</h3><p>Git · GitHub · VS Code<br>PyInstaller · Inno Setup</p><div class="skill-line"><span style="width:78%"></span></div></article>
+      <article class="skill-card"><div class="skill-icon">⟡</div><h3>ENGINEERING</h3><p>OOP · CRUD · Database design<br>Debugging · Software testing</p><div class="skill-line"><span style="width:84%"></span></div></article>
+    </div></section>
+    <section class="section work-section" id="work"><div class="section-wrap"><div class="section-label"><span>03 / SELECTED WORK</span><span>PRODUCTS, NOT JUST PRACTICE</span></div><div class="work-heading"><h2>Building things<br><em>that solve problems.</em></h2><p>From local business workflows to connected digital experiences. Each project reflects a different engineering challenge.</p></div>
+      <div class="featured-projects">
+        <article class="project-card project-featured project-workforce"><div class="project-top"><span class="project-index">01 — ENTERPRISE</span><span class="project-status active">ACTIVE DEVELOPMENT</span></div><div class="project-art art-workforce"><div class="dashboard-art"><div class="dash-sidebar"></div><div class="dash-content"><i></i><i></i><i></i><div class="dash-chart"></div></div></div><span class="art-label">WORKFORCE / 360</span></div><div class="project-info"><div><h3>Workforce360</h3><p>HRMS · Payroll · Workforce Management</p></div><span class="project-arrow">↗</span></div><p class="project-desc">A workforce platform for employee records, biometric attendance, shifts, leave administration and payroll processing.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>SQLAlchemy</span><span>Biometric adapters</span></div><div class="project-foot"><span>BACKEND FOUNDATION · AUTH · ADAPTER LAYER</span><span>01 / 09</span></div></article>
+        <article class="project-card project-featured project-thafriel"><div class="project-top"><span class="project-index">02 — 3D / CREATIVE</span><span class="project-status active purple">ACTIVE DEVELOPMENT</span></div><div class="project-art art-thafriel"><div class="gallery-scene"><div class="gallery-frame frame-a"></div><div class="gallery-frame frame-b"></div><div class="gallery-frame frame-c"></div><div class="gallery-floor"></div></div><span class="art-label">THE MEMORY GALLERY</span></div><div class="project-info"><div><h3>THAFRIEL</h3><p>Immersive 3D Memory Gallery</p></div><span class="project-arrow">↗</span></div><p class="project-desc">A personal memory museum where users arrange photographs in framed displays and explore them inside an interactive 3D environment.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Three.js</span><span>React Three Fiber</span><span>FastAPI</span></div><div class="project-foot"><span>3D SCENE · DYNAMIC FRAMES · AUTHENTICATED IMAGES</span><span>02 / 09</span></div></article>
+        <article class="project-card project-featured project-ambur"><div class="project-top"><span class="project-index">03 — WHOLESALE ERP</span><span class="project-status active amber">ACTIVE DEVELOPMENT</span></div><div class="project-art art-ambur"><div class="ledger-art"><div class="ledger-head"></div><div class="ledger-row"></div><div class="ledger-row"></div><div class="ledger-row"></div><div class="ledger-total"></div></div><span class="art-label">OFFLINE-FIRST OPERATIONS</span></div><div class="project-info"><div><h3>Ambur Wholesale Suite</h3><p>Wholesale ERP · Retailer Credit · Accounting</p></div><span class="project-arrow">↗</span></div><p class="project-desc">An offline-first wholesale system designed for retailer accounts, billing, collections, inventory and double-entry accounting — with LAN desktop support.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>PySide6</span><span>LAN-first</span></div><div class="project-foot"><span>AUTH · RETAILER ROUTES · COLLECTION POSTING LOGIC</span><span>03 / 09</span></div></article>
+        <article class="project-card project-featured project-ledger"><div class="project-top"><span class="project-index">04 — BUSINESS SOFTWARE</span><span class="project-status developed">DEVELOPED</span></div><div class="project-art art-ledger"><div class="invoice-art"><div class="invoice-brand"></div><div class="invoice-line"></div><div class="invoice-line short"></div><div class="invoice-table"></div><div class="invoice-total"></div></div><span class="art-label">SALES / CREDIT / INVOICES</span></div><div class="project-info"><div><h3>Sales Ledger</h3><p>Desktop Sales & Invoice Management</p></div><span class="project-arrow">↗</span></div><p class="project-desc">A Windows desktop application for sales, customer balances, cash and credit transactions, PDF invoices, printing and database backup workflows.</p><div class="tags"><span>Python</span><span>PySide6</span><span>SQLAlchemy</span><span>SQLite</span><span>ReportLab</span></div><div class="project-foot"><span>WINDOWS APP · PDF INVOICES · INSTALLER PACKAGED</span><span>05 / 09</span></div></article>
+      </div>
+      <div class="archive-head"><div><span class="mini-label">THE WIDER REGISTER</span><h3>More ideas in motion.</h3></div><span class="archive-count">05 ADDITIONAL PRODUCTS</span></div>
+      <div class="archive-list">
+        <article><span class="archive-num">05</span><div><h4>PAPERFLOW</h4><p>Net cafe document submission & print control</p></div><span class="project-status early">EARLY-STAGE</span><span class="archive-stack">React · FastAPI · PySide6 (planned)</span></article>
+        <article><span class="archive-num">06</span><div><h4>TILVEX</h4><p>Restaurant POS, orders & operations management</p></div><span class="project-status started">STARTED</span><span class="archive-stack">Python · FastAPI · PostgreSQL (planned)</span></article>
+        <article><span class="archive-num">07</span><div><h4>CODEVAULT</h4><p>Programming notes, bookmarks & learning progress</p></div><span class="project-status planned">PLANNED</span><span class="archive-stack">FastAPI · React · TypeScript</span></article>
+        <article><span class="archive-num">08</span><div><h4>JARVIS</h4><p>Personal AI voice assistant & Windows automation</p></div><span class="project-status experimental">EXPERIMENTAL</span><span class="archive-stack">Python · Speech · AI integration</span></article>
+        <article><span class="archive-num">09</span><div><h4>AI CRM</h4><p>Customer relationship management with AI workflows</p></div><span class="project-status prototype">PROTOTYPE</span><span class="archive-stack">FastAPI · PostgreSQL · React · Groq</span></article>
+      </div>
+      <p class="status-note">Project statuses reflect the portfolio register dated 20 December 2026. Planned scope and experimental directions are not represented as completed products.</p>
+    </div></section>
+    <section class="section section-wrap" id="experience"><div class="section-label"><span>04 / JOURNEY</span><span>EDUCATION & EXPERIENCE</span></div><div class="journey-grid"><div><h2>Learning through<br><em>building in the real world.</em></h2><div class="timeline"><article><span class="timeline-date">JUN 2023 — PRESENT</span><h3>Software Development Intern</h3><h4>Shahi Computers · Ambur</h4><p>Develop and maintain Python-based business applications, implement database operations and PDF reports, and test and improve features against practical business requirements.</p></article><article><span class="timeline-date">2023 — 2026</span><h3>Bachelor of Science — Computer Science</h3><h4>Islamiah College (Autonomous) · Vaniyambadi</h4><p>Graduated with a CGPA of 8.0.</p></article></div></div><aside class="credentials"><div class="credential-head">CERTIFICATIONS <span>2026</span></div><ul><li>Software Engineer Certification <small>HackerRank</small></li><li>Python Programming Mastery <small>Udemy</small></li><li>Python Essentials 1 <small>Cisco Networking Academy</small></li><li>Python Complete Course for Beginners <small>Udemy</small></li><li>Data Analytics Job Simulation <small>Deloitte Australia · Forage</small></li><li>GenAI Powered Data Analytics Job Simulation <small>Tata · Forage</small></li></ul><div class="education-stamp"><strong>8.0</strong><span>CGPA<br>B.SC. COMPUTER SCIENCE</span></div></aside></div></section>
+    <section class="closing-band"><div class="section-wrap closing-inner"><span class="mini-label">THE NEXT CHAPTER</span><h2>Have a problem worth<br><em>building a solution for?</em></h2><a class="button button-primary" href="mailto:kathahanabeel@gmail.com">Let's build something <span>↗</span></a></div></section>
+    <section class="section section-wrap contact-section" id="contact"><div class="section-label"><span>05 / CONTACT</span><span>OPEN TO OPPORTUNITIES</span></div><div class="contact-layout"><div><h2>Let's connect<br><em>and make it happen.</em></h2><p>Interested in software developer and junior software engineer opportunities, collaborative projects and meaningful engineering challenges.</p></div><div class="contact-links"><a href="mailto:kathahanabeel@gmail.com"><span>EMAIL</span><strong>kathahanabeel@gmail.com</strong><b>↗</b></a><a href="tel:+918438754400"><span>PHONE</span><strong>+91 84387 54400</strong><b>↗</b></a><a href="https://linkedin.com/in/k-a-thaha-nabeel" target="_blank" rel="noreferrer"><span>LINKEDIN</span><strong>k-a-thaha-nabeel</strong><b>↗</b></a><a href="https://github.com/thaha-2005" target="_blank" rel="noreferrer"><span>GITHUB</span><strong>thaha-2005</strong><b>↗</b></a></div></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">T<span>.</span></span><span>THAHA NABEEL K A<small>SOFTWARE DEVELOPER</small></span></a><span>DESIGNED & BUILT WITH PURPOSE · 2026</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body></html>
